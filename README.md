@@ -2,11 +2,6 @@
 
 Predicting whether an adult earns over $50K from 1994 Census data (UCI Adult), and choosing a cost-based cutoff for a tax-prep firm flagging likely high earners at client intake.
 
-## Final notebook
-**[Combined_Final.ipynb](Combined_Final.ipynb)** is the final, complete notebook: the descriptive and predictive questions in one file, with all outputs saved.
-
-**How to run:** open it in Colab with the button at the top of the notebook, then Runtime → Restart session and run all. A full run takes about an hour because of the grid searches. Random seeds are fixed, so results reproduce.
-
 ## Notebook sections
 | Section | Contents | Author |
 |---|---|---|
